@@ -11,11 +11,12 @@ A Spotify-inspired music player UI built using HTML and CSS as a frontend develo
 
 - [x] Sidebar UI
 - [x] Main Content Section
-- [ ] Music Player
+- [x] Music Player
+- [x] Responsive Design
 
 ## 📌 Project Status
 
-**In Progress** – Sidebar and Main Content sections completed. Currently working on the Music Player section.
+**Completed** – Successfully developed a responsive Spotify-inspired music player UI with Sidebar, Main Content, and Music Player sections.
 
 ## 👩‍💻 Author
 
