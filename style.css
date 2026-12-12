@@ -8,17 +8,17 @@
   color: #fff;
   overflow: hidden;
 }
-
 .main {
   display: flex;
   height: 100vh;
   margin: 0;
   padding: 0;
 }
+
 /* sidebar */
 .sidebar {
   width: 230px;
-  background-color: 000pink;
+  background-color: #000;
   border-radius: 1rem;
 }
 .nav{
@@ -29,12 +29,12 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
-  height: 100px;
+  height: 80px;
   padding: 0.2rem 0.5rem;
 }
 .nav-option {
   background-color: #121212;
-  line-height: 2rem;
+  line-height: 1.75rem;
   opacity: 0.7;
   padding: 0.2rem 0.5rem;
 }
@@ -53,9 +53,87 @@
   opacity: 1;
 }
 
+.library {
+  background-color: #121212;
+  border-radius: 0.8rem;
+  padding: 0.2rem;
+  margin: 0.5rem 0.2rem 0.2rem 0.2rem;
+  height: 70%;
+}
+.options{
+  background-color: #121212;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.2rem 0.5rem;
+}
+.lib-option{
+  background-color: #121212;
+  line-height: 1.75rem;
+  padding: 0.2rem 0.5rem;
+  opacity: 0.7;
+}
+.lib-option a{
+  text-decoration: none;
+  background-color: #121212;
+  margin-left: 0.25rem;
+  font-size: 1rem;
+}
+.lib-option:hover {
+  opacity: 1;
+}
+.lib-option img{
+  height: 1.4rem;
+  width: 1.4rem;
+}
+.icons{
+  display: flex;
+  justify-content: space-between;
+  background-color: #121212;
+}
+.icons i{
+  background-color: #121212;
+  font-size: 1rem;
+  margin-left: 0.5rem;
+  opacity: 0.7;
+}
+.icons i:hover {
+  opacity: 1;
+}
 
-
-
+.box{
+  background-color: #272626;
+  border-radius: 0.8rem;
+  padding: 0.5rem;
+  margin: 0rem 0.5rem 0.5rem 0.5rem;
+  height: 135px;
+}
+.box-p1{
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  background-color: #272626;
+}
+.box-p2{
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+  opacity: 0.9;
+  background-color: #272626;
+}
+.badge{
+  background-color: #fff;
+  color: #000;
+  padding: 0.2rem 1rem;
+  border-radius: 1.5rem;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  border: none;
+  margin-top: 0.2rem;
+}
+.badge:hover{
+  border: 1px solid #fff;
+}
 /* main-content */
 .main-content {
   background-color: #121212;
@@ -71,6 +149,6 @@
   background-color: #000;
   position: fixed;
   bottom: 0;
-  height: 72px;
+  height: 65px;
   width: 100%;
 }
